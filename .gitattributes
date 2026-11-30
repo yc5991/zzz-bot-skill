@@ -1,0 +1,7 @@
+* text=auto
+
+# 二进制：不参与文本转换与逐行 diff
+*.jpeg binary
+*.jpg  binary
+*.png  binary
+*.sqlite binary

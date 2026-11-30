@@ -1,0 +1,769 @@
+{
+ "version": 1,
+ "note": "唯一事实源：名册 69（59 代理人 + 10 NPC）与 8 张名册外补充卡；AGENT.md 名册、术语表、README 计数都以此为准，改完跑 rag/tools/check_docs.py",
+ "counts": {
+  "bots": 69,
+  "agents": 59,
+  "npcs": 10,
+  "character_dirs": 60,
+  "cards": 66,
+  "roster_with_card": 58,
+  "roster_without_card": 11,
+  "extra_cards": 8,
+  "glossary_characters": 77,
+  "plot_episodes": 77,
+  "glossary_entries": 129
+ },
+ "agents": [
+  {
+   "name": "「11号」",
+   "type": "代理人",
+   "faction": "防卫军·奥波勒斯小队",
+   "attr": "火/强攻",
+   "glossary": "11号",
+   "persona": "「11号」/persona.md",
+   "avatar": "「11号」/「11号」.jpeg",
+   "card": "「11号」.md"
+  },
+  {
+   "name": "「席德」",
+   "type": "代理人",
+   "faction": "防卫军·奥波勒斯小队",
+   "attr": "电/强攻",
+   "glossary": "席德",
+   "persona": "「席德」/persona.md",
+   "avatar": "「席德」/「席德」.jpeg",
+   "card": "「席德」.md"
+  },
+  {
+   "name": "「扳机」",
+   "type": "代理人",
+   "faction": "防卫军·奥波勒斯小队",
+   "attr": "电/击破",
+   "glossary": "扳机",
+   "persona": "「扳机」/persona.md",
+   "avatar": "「扳机」/「扳机」.jpeg",
+   "card": "「扳机」.md"
+  },
+  {
+   "name": "丽娜",
+   "type": "代理人",
+   "faction": "维多利亚家政",
+   "attr": "电/支援",
+   "glossary": "丽娜",
+   "persona": "丽娜/persona.md",
+   "avatar": "丽娜/丽娜.jpeg",
+   "card": "丽娜.md"
+  },
+  {
+   "name": "仪玄",
+   "type": "代理人",
+   "faction": "云岿山",
+   "attr": "玄墨/命破",
+   "glossary": "仪玄",
+   "persona": "仪玄/persona.md",
+   "avatar": "仪玄/仪玄.jpeg",
+   "card": "仪玄.md"
+  },
+  {
+   "name": "伊德海莉",
+   "type": "代理人",
+   "faction": "怪啖屋",
+   "attr": "冰/命破",
+   "glossary": "伊德海莉",
+   "persona": "伊德海莉/persona.md",
+   "avatar": "伊德海莉/伊德海莉.jpeg",
+   "card": "伊德海莉.md"
+  },
+  {
+   "name": "伊芙琳",
+   "type": "代理人",
+   "faction": "天琴座",
+   "attr": "火/强攻",
+   "glossary": "伊芙琳",
+   "persona": "伊芙琳/persona.md",
+   "avatar": "伊芙琳/伊芙琳.jpeg",
+   "card": "伊芙琳.md"
+  },
+  {
+   "name": "克拉蕾",
+   "type": "代理人",
+   "faction": "罗斯凯利法·弗林特工坊",
+   "attr": "电/锋御",
+   "glossary": "克拉蕾",
+   "persona": "克拉蕾/persona.md",
+   "avatar": "克拉蕾/克拉蕾.jpeg",
+   "card": "克拉蕾.md"
+  },
+  {
+   "name": "凯撒",
+   "type": "代理人",
+   "faction": "卡吕冬之子",
+   "attr": "物理/防护",
+   "glossary": "凯撒",
+   "persona": "凯撒/persona.md",
+   "avatar": "凯撒/凯撒.jpeg",
+   "card": "凯撒.md"
+  },
+  {
+   "name": "千夏",
+   "type": "代理人",
+   "faction": "妄想天使",
+   "attr": "物理/支援",
+   "glossary": "千夏",
+   "persona": "千夏/persona.md",
+   "avatar": "千夏/千夏.jpeg",
+   "card": "千夏.md"
+  },
+  {
+   "name": "南宫羽",
+   "type": "代理人",
+   "faction": "妄想天使",
+   "attr": "以太/击破",
+   "glossary": "南宫羽",
+   "persona": "南宫羽/persona.md",
+   "avatar": "南宫羽/南宫羽.jpeg",
+   "card": "南宫羽.md"
+  },
+  {
+   "name": "卢西娅",
+   "type": "代理人",
+   "faction": "怪啖屋",
+   "attr": "以太/支援",
+   "glossary": "卢西娅",
+   "persona": "卢西娅/persona.md",
+   "avatar": "卢西娅/卢西娅.jpeg",
+   "card": "卢西娅.md"
+  },
+  {
+   "name": "可琳",
+   "type": "代理人",
+   "faction": "维多利亚家政",
+   "attr": "物理/强攻",
+   "glossary": "可琳",
+   "persona": "可琳/persona.md",
+   "avatar": "可琳/可琳.jpeg",
+   "card": "可琳.md"
+  },
+  {
+   "name": "叶瞬光",
+   "type": "代理人",
+   "faction": "云岿山",
+   "attr": "凛刃/强攻",
+   "glossary": "叶瞬光",
+   "persona": "叶瞬光/persona.md",
+   "avatar": "叶瞬光/叶瞬光.jpeg",
+   "card": "叶瞬光.md"
+  },
+  {
+   "name": "哲",
+   "type": "代理人",
+   "faction": "法厄同",
+   "attr": "—",
+   "glossary": "哲",
+   "persona": "哲/persona.md",
+   "avatar": "哲/哲.jpeg",
+   "card": "哲.md"
+  },
+  {
+   "name": "奥菲丝&「鬼火」",
+   "type": "代理人",
+   "faction": "防卫军·奥波勒斯小队",
+   "attr": "火/强攻",
+   "glossary": "奥菲丝&「鬼火」",
+   "persona": "奥菲丝&「鬼火」/persona.md",
+   "avatar": "奥菲丝&「鬼火」/奥菲丝&「鬼火」.jpeg",
+   "card": "奥菲丝&「鬼火」.md"
+  },
+  {
+   "name": "妮可",
+   "type": "代理人",
+   "faction": "狡兔屋",
+   "attr": "以太/支援",
+   "glossary": "妮可",
+   "persona": "妮可/persona.md",
+   "avatar": "妮可/妮可.jpeg",
+   "card": "妮可.md"
+  },
+  {
+   "name": "安东",
+   "type": "代理人",
+   "faction": "白祇重工",
+   "attr": "电/强攻",
+   "glossary": "安东",
+   "persona": "安东/persona.md",
+   "avatar": "安东/安东.jpeg",
+   "card": "安东.md"
+  },
+  {
+   "name": "安比",
+   "type": "代理人",
+   "faction": "狡兔屋",
+   "attr": "电/击破",
+   "glossary": "安比",
+   "persona": "安比/persona.md",
+   "avatar": "安比/安比.jpeg",
+   "card": "安比.md"
+  },
+  {
+   "name": "希希芙",
+   "type": "代理人",
+   "faction": "治安局·都市秩序部",
+   "attr": "电/强攻",
+   "glossary": "希希芙",
+   "persona": "希希芙/persona.md",
+   "avatar": "希希芙/希希芙.jpeg",
+   "card": "希希芙.md"
+  },
+  {
+   "name": "希格莉德",
+   "type": "代理人",
+   "faction": "罗斯凯利法·空域巡戍局",
+   "attr": "冰/强攻",
+   "glossary": "希格莉德",
+   "persona": "希格莉德/persona.md",
+   "avatar": "希格莉德/希格莉德.jpeg",
+   "card": "希格莉德.md"
+  },
+  {
+   "name": "悠真",
+   "type": "代理人",
+   "faction": "对空六课",
+   "attr": "电/强攻",
+   "glossary": "悠真",
+   "persona": "悠真/persona.md",
+   "avatar": "悠真/悠真.jpeg",
+   "card": "悠真.md"
+  },
+  {
+   "name": "星见雅",
+   "type": "代理人",
+   "faction": "对空六课",
+   "attr": "烈霜/异常",
+   "glossary": "星见雅",
+   "persona": "星见雅/persona.md",
+   "avatar": "星见雅/星见雅.jpeg",
+   "card": "星见雅.md"
+  },
+  {
+   "name": "普罗米娅",
+   "type": "代理人",
+   "faction": "坎卜斯黑枝",
+   "attr": "冰/异常",
+   "glossary": "普罗米娅",
+   "persona": "普罗米娅/persona.md",
+   "avatar": "普罗米娅/普罗米娅.jpeg",
+   "card": "普罗米娅.md"
+  },
+  {
+   "name": "本",
+   "type": "代理人",
+   "faction": "白祇重工",
+   "attr": "火/防护",
+   "glossary": "本",
+   "persona": "本/persona.md",
+   "avatar": "本/本.jpeg",
+   "card": "本.md"
+  },
+  {
+   "name": "朱鸢",
+   "type": "代理人",
+   "faction": "治安局·刑侦特勤组",
+   "attr": "以太/强攻",
+   "glossary": "朱鸢",
+   "persona": "朱鸢/persona.md",
+   "avatar": "朱鸢/朱鸢.jpeg",
+   "card": "朱鸢.md"
+  },
+  {
+   "name": "柏妮思",
+   "type": "代理人",
+   "faction": "卡吕冬之子",
+   "attr": "火/异常",
+   "glossary": "柏妮思",
+   "persona": "柏妮思/persona.md",
+   "avatar": "柏妮思/柏妮思.jpeg",
+   "card": "柏妮思.md"
+  },
+  {
+   "name": "柚叶",
+   "type": "代理人",
+   "faction": "怪啖屋",
+   "attr": "物理/支援",
+   "glossary": "柚叶",
+   "persona": "柚叶/persona.md",
+   "avatar": "柚叶/柚叶.jpeg",
+   "card": "柚叶.md"
+  },
+  {
+   "name": "柳",
+   "type": "代理人",
+   "faction": "对空六课",
+   "attr": "电/异常",
+   "glossary": "柳",
+   "persona": "柳/persona.md",
+   "avatar": "柳/柳.jpeg",
+   "card": "柳.md"
+  },
+  {
+   "name": "格莉丝",
+   "type": "代理人",
+   "faction": "白祇重工",
+   "attr": "电/异常",
+   "glossary": "格莉丝",
+   "persona": "格莉丝/persona.md",
+   "avatar": "格莉丝/格莉丝.jpeg",
+   "card": "格莉丝.md"
+  },
+  {
+   "name": "橘福福",
+   "type": "代理人",
+   "faction": "云岿山",
+   "attr": "火/击破",
+   "glossary": "橘福福",
+   "persona": "橘福福/persona.md",
+   "avatar": "橘福福/橘福福.jpeg",
+   "card": "橘福福.md"
+  },
+  {
+   "name": "比利",
+   "type": "代理人",
+   "faction": "狡兔屋",
+   "attr": "物理/强攻",
+   "glossary": "比利",
+   "persona": "比利/persona.md",
+   "avatar": "比利/比利.jpeg",
+   "card": "比利.md"
+  },
+  {
+   "name": "洛克茜",
+   "type": "代理人",
+   "faction": "罗斯凯利法·弗林特工坊",
+   "attr": "风/击破",
+   "glossary": "洛克茜",
+   "persona": "洛克茜/persona.md",
+   "avatar": "洛克茜/洛克茜.jpeg",
+   "card": "洛克茜.md"
+  },
+  {
+   "name": "派派",
+   "type": "代理人",
+   "faction": "卡吕冬之子",
+   "attr": "物理/异常",
+   "glossary": "派派",
+   "persona": "派派/persona.md",
+   "avatar": "派派/派派.jpeg",
+   "card": "派派.md"
+  },
+  {
+   "name": "潘引壶",
+   "type": "代理人",
+   "faction": "云岿山",
+   "attr": "物理/防护",
+   "glossary": "潘引壶",
+   "persona": "潘引壶/persona.md",
+   "avatar": "潘引壶/潘引壶.jpeg",
+   "card": "潘引壶.md"
+  },
+  {
+   "name": "照",
+   "type": "代理人",
+   "faction": "坎卜斯黑枝",
+   "attr": "冰/防护",
+   "glossary": "照",
+   "persona": "照/persona.md",
+   "avatar": "照/照.jpeg",
+   "card": "照.md"
+  },
+  {
+   "name": "爱丽丝",
+   "type": "代理人",
+   "faction": "怪啖屋",
+   "attr": "物理/异常",
+   "glossary": "爱丽丝",
+   "persona": "爱丽丝/persona.md",
+   "avatar": "爱丽丝/爱丽丝.jpeg",
+   "card": "爱丽丝.md"
+  },
+  {
+   "name": "爱芮",
+   "type": "代理人",
+   "faction": "妄想天使",
+   "attr": "以太/异常",
+   "glossary": "爱芮",
+   "persona": "爱芮/persona.md",
+   "avatar": "爱芮/爱芮.jpeg",
+   "card": "爱芮.md"
+  },
+  {
+   "name": "猫又",
+   "type": "代理人",
+   "faction": "狡兔屋",
+   "attr": "物理/强攻",
+   "glossary": "猫又",
+   "persona": "猫又/persona.md",
+   "avatar": "猫又/猫又.jpeg",
+   "card": "猫又.md"
+  },
+  {
+   "name": "珂蕾妲",
+   "type": "代理人",
+   "faction": "白祇重工",
+   "attr": "火/击破",
+   "glossary": "珂蕾妲",
+   "persona": "珂蕾妲/persona.md",
+   "avatar": "珂蕾妲/珂蕾妲.jpeg",
+   "card": "珂蕾妲.md"
+  },
+  {
+   "name": "琉音",
+   "type": "代理人",
+   "faction": "坎卜斯黑枝",
+   "attr": "物理/击破",
+   "glossary": "琉音",
+   "persona": "琉音/persona.md",
+   "avatar": "琉音/琉音.jpeg",
+   "card": "琉音.md"
+  },
+  {
+   "name": "真斗",
+   "type": "代理人",
+   "faction": "怪啖屋",
+   "attr": "火/命破",
+   "glossary": "真斗",
+   "persona": "真斗/persona.md",
+   "avatar": "真斗/真斗.jpeg",
+   "card": "真斗.md"
+  },
+  {
+   "name": "简",
+   "type": "代理人",
+   "faction": "治安局·刑侦特勤组",
+   "attr": "物理/异常",
+   "glossary": "简",
+   "persona": "简/persona.md",
+   "avatar": "简/简.jpeg",
+   "card": "简.md"
+  },
+  {
+   "name": "维琳娜",
+   "type": "代理人",
+   "faction": "罗斯凯利法·外务筹策局",
+   "attr": "风/异常",
+   "glossary": "维琳娜",
+   "persona": "维琳娜/persona.md",
+   "avatar": "维琳娜/维琳娜.jpeg",
+   "card": "维琳娜.md"
+  },
+  {
+   "name": "耀嘉音",
+   "type": "代理人",
+   "faction": "天琴座",
+   "attr": "以太/支援",
+   "glossary": "耀嘉音",
+   "persona": "耀嘉音/persona.md",
+   "avatar": "耀嘉音/耀嘉音.jpeg",
+   "card": "耀嘉音.md"
+  },
+  {
+   "name": "艾莲",
+   "type": "代理人",
+   "faction": "维多利亚家政",
+   "attr": "冰/强攻",
+   "glossary": "艾莲",
+   "persona": "艾莲/persona.md",
+   "avatar": "艾莲/艾莲.jpeg",
+   "card": "艾莲.md"
+  },
+  {
+   "name": "苍角",
+   "type": "代理人",
+   "faction": "对空六课",
+   "attr": "冰/支援",
+   "glossary": "苍角",
+   "persona": "苍角/persona.md",
+   "avatar": "苍角/苍角.jpeg",
+   "card": "苍角.md"
+  },
+  {
+   "name": "莱卡恩",
+   "type": "代理人",
+   "faction": "维多利亚家政",
+   "attr": "冰/击破",
+   "glossary": "莱卡恩",
+   "persona": "莱卡恩/persona.md",
+   "avatar": "莱卡恩/莱卡恩.jpeg",
+   "card": "莱卡恩.md"
+  },
+  {
+   "name": "莱特",
+   "type": "代理人",
+   "faction": "卡吕冬之子",
+   "attr": "火/击破",
+   "glossary": "莱特",
+   "persona": "莱特/persona.md",
+   "avatar": "莱特/莱特.jpeg",
+   "card": "莱特.md"
+  },
+  {
+   "name": "菲欧妮",
+   "type": "代理人",
+   "faction": "坎卜斯黑枝",
+   "attr": "—",
+   "glossary": "菲欧妮",
+   "persona": "菲欧妮/persona.md",
+   "avatar": "菲欧妮/菲欧妮.jpeg",
+   "card": null
+  },
+  {
+   "name": "蕾米埃尔",
+   "type": "代理人",
+   "faction": "达识结社",
+   "attr": "流明/异常",
+   "glossary": "蕾米埃尔",
+   "persona": "蕾米埃尔/persona.md",
+   "avatar": "蕾米埃尔/蕾米埃尔.jpeg",
+   "card": "蕾米埃尔.md"
+  },
+  {
+   "name": "薇薇安",
+   "type": "代理人",
+   "faction": "反舌鸟",
+   "attr": "以太/异常",
+   "glossary": "薇薇安",
+   "persona": "薇薇安/persona.md",
+   "avatar": "薇薇安/薇薇安.jpeg",
+   "card": "薇薇安.md"
+  },
+  {
+   "name": "诺姆",
+   "type": "代理人",
+   "faction": "罗斯凯利法·外务筹策局",
+   "attr": "火/击破",
+   "glossary": "诺姆",
+   "persona": "诺姆/persona.md",
+   "avatar": "诺姆/诺姆.jpeg",
+   "card": "诺姆.md"
+  },
+  {
+   "name": "赛斯",
+   "type": "代理人",
+   "faction": "治安局·刑侦特勤组",
+   "attr": "电/防护",
+   "glossary": "赛斯",
+   "persona": "赛斯/persona.md",
+   "avatar": "赛斯/赛斯.jpeg",
+   "card": "赛斯.md"
+  },
+  {
+   "name": "赛维里安",
+   "type": "代理人",
+   "faction": "市政厅",
+   "attr": "—",
+   "glossary": "赛维里安",
+   "persona": "赛维里安/persona.md",
+   "avatar": "赛维里安/赛维里安.jpeg",
+   "card": "赛维里安.md"
+  },
+  {
+   "name": "铃",
+   "type": "代理人",
+   "faction": "法厄同",
+   "attr": "—",
+   "glossary": "铃",
+   "persona": "铃/persona.md",
+   "avatar": "铃/铃.jpeg",
+   "card": "铃.md"
+  },
+  {
+   "name": "雨果",
+   "type": "代理人",
+   "faction": "反舌鸟",
+   "attr": "冰/强攻",
+   "glossary": "雨果",
+   "persona": "雨果/persona.md",
+   "avatar": "雨果/雨果.jpeg",
+   "card": "雨果.md"
+  },
+  {
+   "name": "露西",
+   "type": "代理人",
+   "faction": "卡吕冬之子",
+   "attr": "火/支援",
+   "glossary": "露西",
+   "persona": "露西/persona.md",
+   "avatar": "露西/露西.jpeg",
+   "card": "露西.md"
+  },
+  {
+   "name": "青衣",
+   "type": "代理人",
+   "faction": "治安局·刑侦特勤组",
+   "attr": "电/击破",
+   "glossary": "青衣",
+   "persona": "青衣/persona.md",
+   "avatar": "青衣/青衣.jpeg",
+   "card": "青衣.md"
+  }
+ ],
+ "npcs": [
+  {
+   "name": "亚莎",
+   "type": "NPC",
+   "faction": "新艾利都市民",
+   "attr": "兔希人，六分街「金手指」店长，1.0 老居民",
+   "glossary": "亚莎",
+   "persona": "非代理人/亚莎/persona.md",
+   "avatar": "非代理人/亚莎/亚莎.jpeg",
+   "card": null
+  },
+  {
+   "name": "伊瑟尔德",
+   "type": "NPC",
+   "faction": "新艾利都市民",
+   "attr": "防卫军上校 / 军方研究顾问，奥波勒斯小队的实际支持者",
+   "glossary": "伊瑟尔德",
+   "persona": "非代理人/伊瑟尔德/persona.md",
+   "avatar": "非代理人/伊瑟尔德/伊瑟尔德.jpeg",
+   "card": null
+  },
+  {
+   "name": "兰",
+   "type": "NPC",
+   "faction": "新艾利都市民",
+   "attr": "「141」花店的兰小姐，为顾客备盆栽",
+   "glossary": "兰",
+   "persona": "非代理人/兰/persona.md",
+   "avatar": "非代理人/兰/兰.jpeg",
+   "card": null
+  },
+  {
+   "name": "可可",
+   "type": "NPC",
+   "faction": "新艾利都市民",
+   "attr": "「141」茶奶店店员，招牌饮品宣传",
+   "glossary": "可可",
+   "persona": "非代理人/可可/persona.md",
+   "avatar": "非代理人/可可/可可.jpeg",
+   "card": null
+  },
+  {
+   "name": "启明星",
+   "type": "NPC",
+   "faction": "新艾利都市民",
+   "attr": "绳网委托中间人，自称「业界新星」，驻六分街咖啡店",
+   "glossary": "启明星",
+   "persona": "非代理人/启明星/persona.md",
+   "avatar": "非代理人/启明星/启明星.jpeg",
+   "card": null
+  },
+  {
+   "name": "柏莎",
+   "type": "NPC",
+   "faction": "新艾利都市民",
+   "attr": "H.I.A. 俱乐部 VR 挑战关卡接待（与莱娅轮班）",
+   "glossary": "柏莎",
+   "persona": "非代理人/柏莎/persona.md",
+   "avatar": "非代理人/柏莎/柏莎.jpeg",
+   "card": null
+  },
+  {
+   "name": "红豆",
+   "type": "NPC",
+   "faction": "新艾利都市民",
+   "attr": "澄辉坪滨水区茶馆「饮茶仙」老板娘（粤式酒楼风格）",
+   "glossary": "红豆",
+   "persona": "非代理人/红豆/persona.md",
+   "avatar": "非代理人/红豆/红豆.jpeg",
+   "card": null
+  },
+  {
+   "name": "苏茜",
+   "type": "NPC",
+   "faction": "新艾利都市民",
+   "attr": "人类，六分街「盒」店长，1.0 养成系统",
+   "glossary": "苏茜",
+   "persona": "非代理人/苏茜/persona.md",
+   "avatar": "非代理人/苏茜/苏茜.jpeg",
+   "card": null
+  },
+  {
+   "name": "莱娅",
+   "type": "NPC",
+   "faction": "新艾利都市民",
+   "attr": "H.I.A. 俱乐部 VR 挑战关卡接待",
+   "glossary": "莱娅",
+   "persona": "非代理人/莱娅/persona.md",
+   "avatar": "非代理人/莱娅/莱娅.jpeg",
+   "card": null
+  },
+  {
+   "name": "辛味",
+   "type": "NPC",
+   "faction": "新艾利都市民",
+   "attr": "光映广场「煮釜」火锅店老板娘",
+   "glossary": "辛味",
+   "persona": "非代理人/辛味/persona.md",
+   "avatar": "非代理人/辛味/辛味.jpeg",
+   "card": null
+  }
+ ],
+ "extra_cards": [
+  {
+   "name": "雅",
+   "card": "雅.md",
+   "kind": "重复卡",
+   "base": "星见雅",
+   "note": "与「星见雅」同一角色，卡内标题即「雅 · 星见雅」；不另建 bot"
+  },
+  {
+   "name": "派派·韦尔",
+   "card": "派派·韦尔.md",
+   "kind": "重复卡",
+   "base": "派派",
+   "note": "与「派派」同一角色（全名卡）；不另建 bot"
+  },
+  {
+   "name": "星徽·比利",
+   "card": "星徽·比利.md",
+   "kind": "异格形态",
+   "base": "比利",
+   "note": "比利的异格形态；不另建 bot"
+  },
+  {
+   "name": "零号·安比",
+   "card": "零号·安比.md",
+   "kind": "异格形态",
+   "base": "安比",
+   "note": "安比的异格形态；不另建 bot"
+  },
+  {
+   "name": "佩洛伊斯",
+   "card": "佩洛伊斯.md",
+   "kind": "名册外角色",
+   "base": null,
+   "note": "无角色目录与 persona，只进知识库；不建 bot"
+  },
+  {
+   "name": "波可娜",
+   "card": "波可娜.md",
+   "kind": "名册外角色",
+   "base": null,
+   "note": "无角色目录与 persona，只进知识库；不建 bot"
+  },
+  {
+   "name": "知更鸟",
+   "card": "知更鸟.md",
+   "kind": "名册外角色",
+   "base": null,
+   "note": "未实装（3.4），无角色目录与 persona；不建 bot"
+  },
+  {
+   "name": "般岳",
+   "card": "般岳.md",
+   "kind": "名册外角色",
+   "base": null,
+   "note": "无角色目录与 persona，只进知识库；不建 bot"
+  }
+ ]
+}
