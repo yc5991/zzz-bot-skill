@@ -1,8 +1,11 @@
 # -*- coding: utf-8 -*-
-"""构建 kb/：世界观 + 角色卡 + 剧情（已校正）+ SQLite FTS5 检索索引。
+"""构建 rag/：世界观 + 角色卡 + 剧情（已校正）+ SQLite FTS5 检索索引。
 
 在项目根目录运行：
-    python kb/tools/build_kb.py
+    python rag/tools/build_kb.py
+
+注意：重建需要 `参考wiki/` 与 `_work/bili-transcribe/`（未入库）。
+纯 clone 上只能查询（query.py），不能重建；`rag/index/kb.sqlite` 是随仓库提交的产物。
 """
 import glob
 import json
@@ -20,7 +23,13 @@ if not os.path.exists(WIKI):
     WIKI = os.path.join(ROOT, "_work", "参考wiki")
 WORK = os.path.join(ROOT, "_work", "bili-transcribe")
 KB = os.path.join(ROOT, "rag")
-GLOSSARY = json.load(open(os.path.join(ROOT, "_work", "rag", "glossary.json"), encoding="utf-8"))
+# 术语表：优先仓库内 rag/glossary.json，老工作目录 _work/rag/ 作为回退
+GLOSSARY_PATH = os.path.join(KB, "glossary.json")
+if not os.path.exists(GLOSSARY_PATH):
+    GLOSSARY_PATH = os.path.join(ROOT, "_work", "rag", "glossary.json")
+if not os.path.exists(GLOSSARY_PATH):
+    sys.exit("缺少术语表：rag/glossary.json（或 _work/rag/glossary.json）")
+GLOSSARY = json.load(open(GLOSSARY_PATH, encoding="utf-8"))
 
 CHARS = {c["canonical"]: c for c in GLOSSARY["characters"]}
 TERMS = {t["canonical"]: t for t in GLOSSARY["terms"]}
@@ -141,6 +150,20 @@ def entities(text):
     return found_c, found_t
 
 
+def card_link(name):
+    """术语表规范名 → 实际角色卡文件名。
+
+    术语表用裸名（如 `11号`/`席德`/`扳机`），角色卡文件名带书名号（`「11号」.md`），
+    直接拼路径会生成死链，这里按实际存在的文件回退一次。
+    """
+    if os.path.exists(os.path.join(KB, "characters", f"{name}.md")):
+        return name
+    if not name.startswith("「") and os.path.exists(
+            os.path.join(KB, "characters", f"「{name}」.md")):
+        return f"「{name}」"
+    return name
+
+
 plot_index = []
 plot_chunks = []
 for pg in pages:
@@ -158,7 +181,7 @@ for pg in pages:
         f"# P{n:02d} {pg['part']}",
         "",
         f"- 时长：{fmt_dur(pg['duration'])}　字数：{len(text)}",
-        f"- 角色：{'、'.join(f'[{c}](../../characters/{c}.md)' for c in cast) or '—'}",
+        f"- 角色：{'、'.join(f'[{card_link(c)}](../../characters/{card_link(c)}.md)' for c in cast) or '—'}",
         f"- 设定：{'、'.join(terms) or '—'}",
         f"- 章节：{season} · {chapter}",
         "",

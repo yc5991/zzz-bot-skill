@@ -185,7 +185,7 @@
    "type": "character"
   },
   {
-   "canonical": "奥菲丝&「鬼火",
+   "canonical": "奥菲丝&「鬼火」",
    "full": "奥菲丝·马格努森 &「鬼火」",
    "english": "Orphie Magnusson & Magus",
    "faction": "防卫军·奥波勒斯小队",
@@ -193,7 +193,7 @@
     "奥菲丝",
     "奥菲丝·马格努森 &「鬼火」"
    ],
-   "pinyin": "ao fei si &「 gui huo",
+   "pinyin": "ao fei si & gui huo",
    "type": "character"
   },
   {
@@ -751,6 +751,131 @@
     "前辈朱鸢"
    ],
    "pinyin": "qing yi",
+   "type": "character"
+  },
+  {
+   "canonical": "菲欧妮",
+   "full": "菲欧妮·蕾法爱菈",
+   "english": "",
+   "faction": "坎卜斯黑枝",
+   "aliases": [
+    "菲欧妮·蕾法爱菈"
+   ],
+   "pinyin": "fei ou ni",
+   "type": "character"
+  },
+  {
+   "canonical": "赛维里安",
+   "full": "赛维里安·洛威尔",
+   "english": "",
+   "faction": "市政厅",
+   "aliases": [
+    "赛维里安·洛威尔"
+   ],
+   "pinyin": "sai wei li an",
+   "type": "character"
+  },
+  {
+   "canonical": "知更鸟",
+   "full": "知更鸟",
+   "english": "Robin",
+   "faction": "未名界域",
+   "aliases": [
+    "Robin"
+   ],
+   "pinyin": "zhi geng niao",
+   "type": "character"
+  },
+  {
+   "canonical": "亚莎",
+   "full": "亚莎",
+   "english": "",
+   "faction": "新艾利都市民",
+   "aliases": [],
+   "pinyin": "ya sha",
+   "type": "character"
+  },
+  {
+   "canonical": "伊瑟尔德",
+   "full": "伊瑟尔德",
+   "english": "",
+   "faction": "新艾利都市民",
+   "aliases": [],
+   "pinyin": "yi se er de",
+   "type": "character"
+  },
+  {
+   "canonical": "兰",
+   "full": "兰",
+   "english": "",
+   "faction": "新艾利都市民",
+   "aliases": [
+    "兰小姐"
+   ],
+   "pinyin": "lan",
+   "type": "character"
+  },
+  {
+   "canonical": "可可",
+   "full": "可可",
+   "english": "",
+   "faction": "新艾利都市民",
+   "aliases": [],
+   "pinyin": "ke ke",
+   "type": "character"
+  },
+  {
+   "canonical": "启明星",
+   "full": "启明星",
+   "english": "",
+   "faction": "新艾利都市民",
+   "aliases": [],
+   "pinyin": "qi ming xing",
+   "type": "character"
+  },
+  {
+   "canonical": "柏莎",
+   "full": "柏莎",
+   "english": "",
+   "faction": "新艾利都市民",
+   "aliases": [],
+   "pinyin": "bo sha",
+   "type": "character"
+  },
+  {
+   "canonical": "红豆",
+   "full": "红豆",
+   "english": "",
+   "faction": "新艾利都市民",
+   "aliases": [],
+   "pinyin": "hong dou",
+   "type": "character"
+  },
+  {
+   "canonical": "苏茜",
+   "full": "苏茜",
+   "english": "",
+   "faction": "新艾利都市民",
+   "aliases": [],
+   "pinyin": "su qian",
+   "type": "character"
+  },
+  {
+   "canonical": "莱娅",
+   "full": "莱娅",
+   "english": "",
+   "faction": "新艾利都市民",
+   "aliases": [],
+   "pinyin": "lai ya",
+   "type": "character"
+  },
+  {
+   "canonical": "辛味",
+   "full": "辛味",
+   "english": "",
+   "faction": "新艾利都市民",
+   "aliases": [],
+   "pinyin": "xin wei",
    "type": "character"
   }
  ],

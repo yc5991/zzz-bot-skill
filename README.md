@@ -29,23 +29,38 @@
 
 配置完成后，先回答它一个问题：**你扮演哲、铃，还是都不选（当市长旁观）？**
 
+## 本地检索演示
+
+在仓库根目录运行以下命令。示例使用随仓库提供的 SQLite 索引，查询词和结果都留在电脑上。
+
+```sh
+python -m pip install jieba==0.42.1 "setuptools<81"
+python rag/tools/query.py "零号空洞" --kind world -k 3
+python rag/tools/query.py "邦布" --json
+```
+
+更多搜索选项和索引说明见 [知识库文档](rag/README.md)。
+
 ## 目录结构
 
 ```text
 zzz-bot-skill/
 ├── AGENT.md          市长入口：69 人名册、建档流程、数据库上传、头像、群聊、记忆、例程
 ├── rag/              知识库
+│   ├── roster.json   名册唯一事实源（69 人 + 8 张补充卡）
 │   ├── world/        世界观、术语、势力、游戏内时间线、16 篇考据摘要
-│   ├── characters/   64 张角色卡
+│   ├── characters/   66 张角色卡（58 张名册卡 + 8 张补充卡）
 │   ├── plot/         77 集主线剧情（已做术语校正）
 │   ├── index/        kb.sqlite（FTS5 检索库）
-│   └── tools/        query.py 查询脚本
-├── 角色目录/         59 位代理人：persona.md + 头像
+│   └── tools/        query.py 查询脚本、check_docs.py 口径校验
+├── <角色名>/         59 位代理人：persona.md + 头像
 ├── 非代理人/         10 位 NPC：persona.md + 头像 + 人物资料.md
 ├── README.md
 ├── LICENSE
 └── NOTICE.md
 ```
+
+> **口径（唯一事实源 `rag/roster.json`）**：名册 **69 位角色 bot** = 59 位代理人 + 10 位 NPC；角色顶层 **60 个目录** = 59 个 `<角色名>/` + 1 个 `非代理人/`（内含 10 个 NPC）；**66 张角色卡** = 58 张名册成员卡 + 8 张补充卡（4 张异格/重复卡 + 4 位名册外角色，均不建号）；术语表 **77 条角色名** = 69 名册 + 8 补充卡。菲欧妮与 10 位 NPC 暂无角色卡，建档时跳过「角色卡」一项。改完名册跑 `python rag/tools/check_docs.py` 校验。
 
 ## 授权
 

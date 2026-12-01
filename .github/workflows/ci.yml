@@ -1,0 +1,70 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 安装依赖
+        run: pip install --disable-pip-version-check jieba
+
+      - name: 语法检查
+        run: python -m py_compile rag/tools/query.py rag/tools/build_kb.py rag/tools/check_docs.py
+
+      - name: 文档口径检查
+        run: python rag/tools/check_docs.py
+
+      - name: 检索冒烟测试
+        run: |
+          python rag/tools/query.py "零号空洞是什么" --kind world -k 2
+          python rag/tools/query.py "妮可和法厄同是什么关系" -k 2
+          python rag/tools/query.py "第三季结局" --season 第三季 -k 2
+          python rag/tools/query.py "邦布" --json -k 1 > /dev/null
+
+      - name: 知识库完整性
+        run: |
+          python - <<'PY'
+          import json, sqlite3, sys
+          db = "rag/index/kb.sqlite"
+          con = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
+          ok = con.execute("PRAGMA integrity_check").fetchone()[0]
+          chunks = con.execute("SELECT COUNT(*) FROM chunks").fetchone()[0]
+          fts = con.execute("SELECT COUNT(*) FROM fts").fetchone()[0]
+          stats = json.load(open("rag/index/stats.json", encoding="utf-8"))
+          assert ok == "ok", ok
+          assert chunks == fts == stats["chunks"], (chunks, fts, stats)
+          print("chunks", chunks, "ok")
+          PY
+
+      - name: 内部链接检查
+        run: |
+          python - <<'PY'
+          import glob, os, re, sys
+          link = re.compile(r"\]\((?:<([^>]+)>|([^)\s]+))")
+          bad = []
+          for md in glob.glob("**/*.md", recursive=True):
+              base = os.path.dirname(md)
+              for i, line in enumerate(open(md, encoding="utf-8"), 1):
+                  for m in link.finditer(line):
+                      target = m.group(1) or m.group(2)
+                      if target.startswith(("http://", "https://", "#", "mailto:")):
+                          continue
+                      target = target.split("#")[0]
+                      if not target:
+                          continue
+                      if not os.path.exists(os.path.normpath(os.path.join(base, target))):
+                          bad.append(f"{md}:{i} -> {target}")
+          print("\n".join(bad))
+          if bad:
+              sys.exit(f"{len(bad)} 个失效链接")
+          print("链接检查通过")
+          PY

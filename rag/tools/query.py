@@ -8,12 +8,17 @@
 """
 import argparse
 import json
+import logging
 import os
 import re
 import sqlite3
 import sys
 
 import jieba
+
+# jieba 默认用 DEBUG 级 logging 往 stderr 打「Building prefix dict…」，
+# 会污染 bot 侧的命令输出，这里只保留错误。
+jieba.setLogLevel(logging.ERROR)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 KB = os.path.dirname(HERE)
