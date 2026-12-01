@@ -29,6 +29,18 @@
 
 配置完成后，先回答它一个问题：**你扮演哲、铃，还是都不选（当市长旁观）？**
 
+## 本地检索演示
+
+在仓库根目录运行以下命令。示例使用随仓库提供的 SQLite 索引，查询词和结果都留在电脑上。
+
+```sh
+python -m pip install jieba==0.42.1 "setuptools<81"
+python rag/tools/query.py "零号空洞" --kind world -k 3
+python rag/tools/query.py "邦布" --json
+```
+
+更多搜索选项和索引说明见 [知识库文档](rag/README.md)。
+
 ## 目录结构
 
 ```text
