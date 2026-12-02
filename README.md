@@ -1,5 +1,7 @@
 # zzz-bot-skill · 绝区零角色 skill
 
+[![CI](https://github.com/yc5991/zzz-bot-skill/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/yc5991/zzz-bot-skill/actions/workflows/ci.yml)
+
 > English: [README.en.md](README.en.md) · 贡献与二创规则：[CONTRIBUTING.md](CONTRIBUTING.md)
 
 ## 项目介绍
